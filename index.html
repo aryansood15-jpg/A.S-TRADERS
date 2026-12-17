@@ -173,7 +173,7 @@
       <!-- Navigation Links -->
       <nav class="hidden lg:flex items-center space-x-8 text-sm font-bold text-slate-700">
         <a href="#species" class="hover:text-emerald-700 transition">Target Species</a>
-        <a href="#products" class="hover:text-emerald-700 transition">Product Portfolio (9)</a>
+        <a href="#products" class="hover:text-emerald-700 transition">Product Portfolio (12)</a>
         <a href="#categories" class="hover:text-emerald-700 transition">Therapeutic Focus</a>
         <a href="#faq" class="hover:text-emerald-700 transition">FAQ</a>
         <a href="#about" class="hover:text-emerald-700 transition">About Firm</a>
@@ -213,7 +213,7 @@
           </p>
           <div class="flex flex-wrap gap-4 pt-2">
             <a href="#products" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-7 py-3.5 rounded-lg transition inline-flex items-center shadow-lg">
-              Explore All 9 Formulations <i class="fa-solid fa-arrow-down ml-2 text-xs"></i>
+              Explore All 12 Formulations <i class="fa-solid fa-arrow-down ml-2 text-xs"></i>
             </a>
           </div>
         </div>
@@ -338,10 +338,10 @@
 
       <!-- Filter Buttons -->
       <div class="flex overflow-x-auto hide-scrollbar gap-2 mb-10 pb-2 snap-x">
-        <button onclick="filterProducts('all')" class="filter-btn active shrink-0 px-4 py-2 rounded-lg text-xs font-bold border border-slate-300 bg-emerald-700 text-white transition">All Formulations (9)</button>
-        <button onclick="filterProducts('dairy')" class="filter-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Dairy & Cattle (5)</button>
+        <button onclick="filterProducts('all')" class="filter-btn active shrink-0 px-4 py-2 rounded-lg text-xs font-bold border border-slate-300 bg-emerald-700 text-white transition">All Formulations (12)</button>
+        <button onclick="filterProducts('dairy')" class="filter-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Dairy & Cattle (9)</button>
         <button onclick="filterProducts('poultry')" class="filter-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Poultry & Birds (2)</button>
-        <button onclick="filterProducts('health')" class="filter-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Digestive & Vitality (2)</button>
+        <button onclick="filterProducts('health')" class="filter-btn shrink-0 px-4 py-2 rounded-lg text-xs font-bold border border-slate-300 text-slate-700 hover:bg-slate-100 transition">Digestive & Vitality (3)</button>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -349,9 +349,11 @@
         <!-- Product 1: R.S. MIN FORTE CHELATED (Amazon) -->
         <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="/rs-min-forte-chelated.png" loading="lazy" alt="R.S. Min Forte Chelated Minerals pack" width="800" height="600" class="w-full h-full object-contain" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/RS_MIN_Forte_900x600.jpg" loading="lazy" alt="R.S. Min Forte Chelated Minerals product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/rs-min-forte-chelated.png" loading="lazy" alt="R.S. Min Forte Chelated Minerals pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-emerald-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Chelated Minerals</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/RS_MIN_Forte_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/rs-min-forte-chelated.png" alt="" class="w-full h-full object-cover" /></button></div>
             </div>
             <div class="p-6 pb-2">
               <h3 class="text-lg font-extrabold text-slate-900">R.S. MIN FORTE CHELATED</h3>
@@ -376,9 +378,11 @@
         <!-- Product 2: CAL-PHOS D.C.P.+ (Amazon) -->
         <article data-category="poultry" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="/cal-phos-dcp.png" loading="lazy" alt="Cal Phos DCP feed supplement for poultry and cattle pack" width="800" height="600" class="w-full h-full object-contain" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/Cal_Phos_DCP_900x600.jpg" loading="lazy" alt="Cal Phos DCP feed supplement for poultry and cattle product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/cal-phos-dcp.png" loading="lazy" alt="Cal Phos DCP feed supplement for poultry and cattle pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-indigo-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Poultry & Cattle DCP</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/Cal_Phos_DCP_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/cal-phos-dcp.png" alt="" class="w-full h-full object-cover" /></button></div>
             </div>
             <div class="p-6 pb-2">
               <h3 class="text-lg font-extrabold text-slate-900">CAL-PHOS D.C.P.+</h3>
@@ -400,39 +404,14 @@
           </div>
         </article>
 
-        <!-- Product 6: R.S. BUFF (Amazon) -->
-        <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
-          <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="/rs-buff.png" loading="lazy" alt="R.S. Buff rumen buffer pack" width="800" height="600" class="w-full h-full object-contain" />
-              <span class="absolute top-3 left-3 bg-emerald-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Rumen Acidosis Guard</span>
-            </div>
-            <div class="p-6 pb-2">
-              <h3 class="text-lg font-extrabold text-slate-900">R.S. BUFF</h3>
-              <p class="text-xs text-emerald-700 font-bold mb-3">Buffer & Digestive Supplement</p>
-              <div class="bg-slate-50 rounded-lg p-3 text-xs space-y-1.5 text-slate-700 border border-slate-100">
-                <div><span class="font-semibold text-slate-900">Action:</span> Regulates acidic rumen environment, optimizes pH, and restores appetite.</div>
-                <div><span class="font-semibold text-slate-900">Dosage:</span> Cattle/Buffalo: 25-50g daily.</div>
-              </div>
-            </div>
-          </div>
-          <div class="p-6 pt-2 space-y-2">
-            <a href="https://amzn.in/d/0esCvcrH" target="_blank" rel="noopener noreferrer" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 text-xs font-bold py-2.5 rounded-lg text-center transition flex items-center justify-center">
-              <i class="fa-brands fa-amazon mr-2 text-sm"></i> Buy on Amazon
-            </a>
-              
-            <a href="https://wa.me/918847687578?text=Hello%20A.S.%20Traders,%20please%20send%20quote%20for%20R.S.%20BUFF." target="_blank" rel="noopener noreferrer" class="w-full bg-slate-900 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 rounded-lg text-center transition flex items-center justify-center">
-              <i class="fa-brands fa-whatsapp mr-2 text-emerald-400 text-sm"></i> Inquire Price Quote
-            </a>
-          </div>
-        </article>
-
         <!-- Product 3: R.S. CAL-12+ LIQUID (Amazon) -->
         <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="/rs-cal-12.png" loading="lazy" alt="R.S. Cal-12+ liquid calcium pack" width="800" height="600" class="w-full h-full object-contain" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/RS_CAL_12_Plus_900x600.jpg" loading="lazy" alt="R.S. Cal-12+ liquid calcium product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/rs-cal-12.png" loading="lazy" alt="R.S. Cal-12+ liquid calcium pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-cyan-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">High Calcium Liquid</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/RS_CAL_12_Plus_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/rs-cal-12.png" alt="" class="w-full h-full object-cover" /></button></div>
             </div>
             <div class="p-6 pb-2">
               <h3 class="text-lg font-extrabold text-slate-900">R.S. CAL-12+</h3>
@@ -457,9 +436,11 @@
 <!-- NEW: YEAST CAL PLUS (Amazon) -->
 <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
   <div>
-    <div class="aspect-[4/3] bg-white overflow-hidden relative">
-      <img src="/yeast-cal-plus.png" loading="lazy" alt="Yeast Cal Plus feed supplement pack" width="800" height="600" class="w-full h-full object-contain" />
+    <div class="aspect-[3/2] bg-white overflow-hidden relative">
+      <img src="/Yeast_Cal_Plus_900x600.jpg" loading="lazy" alt="Yeast Cal Plus feed supplement product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/yeast-cal-plus.png" loading="lazy" alt="Yeast Cal Plus feed supplement pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
       <span class="absolute top-3 left-3 bg-emerald-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Yeast + Calcium</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/Yeast_Cal_Plus_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/yeast-cal-plus.png" alt="" class="w-full h-full object-cover" /></button></div>
     </div>
     <div class="p-6 pb-2">
       <h3 class="text-lg font-extrabold text-slate-900">YEAST CAL PLUS</h3>
@@ -483,9 +464,11 @@
         <!-- NEW: TOXIN BINDER PLUS (Amazon) -->
 <article data-category="health dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
   <div>
-    <div class="aspect-[4/3] bg-white overflow-hidden relative">
-      <img src="/toxin-binder-plus.png" loading="lazy" alt="Toxin Binder Plus mycotoxin binder pack" width="800" height="600" class="w-full h-full object-contain" />
+    <div class="aspect-[3/2] bg-white overflow-hidden relative">
+      <img src="/Toxin_Binder_Plus_900x600.jpg" loading="lazy" alt="Toxin Binder Plus mycotoxin binder product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/toxin-binder-plus.png" loading="lazy" alt="Toxin Binder Plus mycotoxin binder pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
       <span class="absolute top-3 left-3 bg-red-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Mycotoxin Binder</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/Toxin_Binder_Plus_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/toxin-binder-plus.png" alt="" class="w-full h-full object-cover" /></button></div>
     </div>
     <div class="p-6 pb-2">
       <h3 class="text-lg font-extrabold text-slate-900">TOXIN BINDER PLUS</h3>
@@ -509,9 +492,11 @@
         <!-- Product 4: FERRICAL-L (Amazon) -->
         <article data-category="health" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="/ferrical-l.png" loading="lazy" alt="FERRICAL-L liquid animal feed supplement pack" width="800" height="600" class="w-full h-full object-contain" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/Ferrical_L_900x600.jpg" loading="lazy" alt="FERRICAL-L liquid animal feed supplement product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/ferrical-l.png" loading="lazy" alt="FERRICAL-L liquid animal feed supplement pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-amber-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Iron & Blood Formula</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/Ferrical_L_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/ferrical-l.png" alt="" class="w-full h-full object-cover" /></button></div>
             </div>
             <div class="p-6 pb-2">
               <h3 class="text-lg font-extrabold text-slate-900">FERRICAL - L</h3>
@@ -535,9 +520,11 @@
         <!-- NEW: Rumen BYPASS FAT -->
 <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
   <div>
-    <div class="aspect-[4/3] bg-white overflow-hidden relative">
-      <img src="/bypass-fat.png" loading="lazy" alt="Bypass Fat feed supplement pack" width="800" height="600" class="w-full h-full object-contain" />
+    <div class="aspect-[3/2] bg-white overflow-hidden relative">
+      <img src="/Fat_Bypass_900x600.jpg" loading="lazy" alt="Bypass Fat feed supplement product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/bypass-fat.png" loading="lazy" alt="Bypass Fat feed supplement pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
       <span class="absolute top-3 left-3 bg-orange-700 text-white text-[11px] font-bold px-2.5 py-1 rounded">Energy & Milk Fat</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/Fat_Bypass_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/bypass-fat.png" alt="" class="w-full h-full object-cover" /></button></div>
     </div>
     <div class="p-6 pb-2">
       <h3 class="text-lg font-extrabold text-slate-900"> BYPASS FAT</h3>
@@ -562,9 +549,11 @@
         <!-- Product 5: R.S. RAKSHAK -->
         <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="/rs-rakshak.png" loading="lazy" alt="R.S. Rakshak with Rumen Buffer + Toxin Binder pack" width="800" height="600" class="w-full h-full object-contain" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/RS_Rakshak_900x600.jpg" loading="lazy" alt="R.S. Rakshak with Rumen Buffer + Toxin Binder product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/rs-rakshak.png" loading="lazy" alt="R.S. Rakshak with Rumen Buffer + Toxin Binder pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-slate-900/90 text-amber-400 text-[11px] font-bold px-2.5 py-1 rounded">Rumen Buffer & Toxin Control</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/RS_Rakshak_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/rs-rakshak.png" alt="" class="w-full h-full object-cover" /></button></div>
             </div>
             <div class="p-6 pb-2">
               <h3 class="text-lg font-extrabold text-slate-900">R.S. RAKSHAK</h3>
@@ -586,11 +575,40 @@
           </div>
         </article>
 
+        <!-- Product 6: R.S. BUFF (Amazon) -->
+        <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
+          <div>
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/RS_BUFF_900x600.jpg" loading="lazy" alt="R.S. Buff rumen buffer product photo" width="900" height="600" class="gal-img w-full h-full object-cover" />
+              <img src="/rs-buff.png" loading="lazy" alt="R.S. Buff rumen buffer pack" width="800" height="600" class="gal-img hidden w-full h-full object-contain" />
+              <span class="absolute top-3 left-3 bg-emerald-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Rumen Acidosis Guard</span>
+              <div class="absolute bottom-2 right-2 flex gap-1.5"><button type="button" onclick="showImg(this,0)" aria-label="Product photo" class="gal-thumb w-11 h-8 rounded border-2 border-emerald-600 overflow-hidden bg-white shadow"><img src="/RS_BUFF_900x600.jpg" alt="" class="w-full h-full object-cover" /></button><button type="button" onclick="showImg(this,1)" aria-label="Product poster" class="gal-thumb w-11 h-8 rounded border-2 border-white overflow-hidden bg-white shadow"><img src="/rs-buff.png" alt="" class="w-full h-full object-cover" /></button></div>
+            </div>
+            <div class="p-6 pb-2">
+              <h3 class="text-lg font-extrabold text-slate-900">R.S. BUFF</h3>
+              <p class="text-xs text-emerald-700 font-bold mb-3">Buffer & Digestive Supplement</p>
+              <div class="bg-slate-50 rounded-lg p-3 text-xs space-y-1.5 text-slate-700 border border-slate-100">
+                <div><span class="font-semibold text-slate-900">Action:</span> Regulates acidic rumen environment, optimizes pH, and restores appetite.</div>
+                <div><span class="font-semibold text-slate-900">Dosage:</span> Cattle/Buffalo: 25-50g daily.</div>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 pt-2 space-y-2">
+            <a href="https://amzn.in/d/0esCvcrH" target="_blank" rel="noopener noreferrer" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 text-xs font-bold py-2.5 rounded-lg text-center transition flex items-center justify-center">
+              <i class="fa-brands fa-amazon mr-2 text-sm"></i> Buy on Amazon
+            </a>
+              
+            <a href="https://wa.me/918847687578?text=Hello%20A.S.%20Traders,%20please%20send%20quote%20for%20R.S.%20BUFF." target="_blank" rel="noopener noreferrer" class="w-full bg-slate-900 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 rounded-lg text-center transition flex items-center justify-center">
+              <i class="fa-brands fa-whatsapp mr-2 text-emerald-400 text-sm"></i> Inquire Price Quote
+            </a>
+          </div>
+        </article>
+
         <!-- Product 7: CALCIUM PHOS AD3 PLUS -->
         <article data-category="poultry dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="https://images.unsplash.com/photo-1588714477688-cf28a50e94f7?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Calcium Phos AD3 Plus Cattle and Poultry" width="800" height="400" class="w-full h-full object-cover" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/calcium-phos-ad3-plus.png" loading="lazy" alt="Calcium Phos AD3 Plus feed supplement pack" width="800" height="600" class="w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-blue-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Calcium + Vit AD3</span>
             </div>
             <div class="p-6 pb-2">
@@ -612,8 +630,8 @@
         <!-- Product 8: HEAT-FORTE -->
         <article data-category="dairy" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="Heat Forte Cattle Breeding Powder" width="800" height="400" class="w-full h-full object-cover" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/heat-forte.png" loading="lazy" alt="Heat-Forte cattle fertility powder pack" width="800" height="600" class="w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-rose-800 text-white text-[11px] font-bold px-2.5 py-1 rounded">Reproduction Care</span>
             </div>
             <div class="p-6 pb-2">
@@ -635,8 +653,8 @@
         <!-- Product 9: R.S. DIGESTIVE MIXTURE -->
         <article data-category="health" class="product-card bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between hover:shadow-lg transition">
           <div>
-            <div class="aspect-[4/3] bg-white overflow-hidden relative">
-              <img src="https://images.unsplash.com/photo-1527153857715-3908f2bae5e8?auto=format&fit=crop&w=800&q=80" loading="lazy" alt="R.S. Digestive Mixture Herbal Livestock Digestion" width="800" height="400" class="w-full h-full object-cover" />
+            <div class="aspect-[3/2] bg-white overflow-hidden relative">
+              <img src="/rs-digestive-mixture.png" loading="lazy" alt="R.S. Digestive Mixture pack" width="800" height="600" class="w-full h-full object-contain" />
               <span class="absolute top-3 left-3 bg-amber-700 text-white text-[11px] font-bold px-2.5 py-1 rounded">Herbal Digestion</span>
             </div>
             <div class="p-6 pb-2">
@@ -897,6 +915,15 @@
         } else {
           card.style.display = 'none';
         }
+      });
+    }
+
+    function showImg(btn, i) {
+      const box = btn.closest('.relative');
+      box.querySelectorAll('.gal-img').forEach((im, k) => im.classList.toggle('hidden', k !== i));
+      box.querySelectorAll('.gal-thumb').forEach((t, k) => {
+        t.classList.toggle('border-emerald-600', k === i);
+        t.classList.toggle('border-white', k !== i);
       });
     }
 
