@@ -1,22 +1,33 @@
 # A.S. Traders
 
-> A.S. Traders is a wholesale supplier and distributor of veterinary feed supplements, cattle mineral mixtures, rumen buffers, and livestock nutrition products based in Moga, Punjab, India.
+> A.S. Traders is a wholesale supplier and distributor of veterinary feed supplements, cattle mineral mixtures, rumen buffers, and livestock nutrition products based in Moga, Punjab, India. It also offers distributorship opportunities and third-party (contract) manufacturing of cattle feed supplements.
 
 A.S. Traders supplies dairy farmers, commercial feed millers, and veterinary stockists across India with feed-grade nutritional supplements designed to enhance milk yield, improve reproductive fertility, prevent metabolic acidosis, and support skeletal health.
 
 ## Core Products & Documentation
-- [R.S. RAKSHAK](https://www.as-traders.in/#products): Cattle feed additive combining yeast MOS, sodium bicarbonate, and bentonite for rumen buffering, toxin binding, and milk yield support.
-- [R.S. MIN FORTE CHELATED](https://www.as-traders.in/#products): Amino acid chelated mineral and vitamin supplement powder for high-yielding dairy cattle.
-- [CALCIUM PHOS AD3 PLUS](https://www.as-traders.in/#products): High-potency calcium (26%), phosphorus (16%), and Vitamin A/D3 supplement for cattle and poultry.
-- [CAL-PHOS D.C.P.+](https://www.as-traders.in/#products): Feed-grade dicalcium phosphate supplement with zinc and iron for bone mineralization and eggshell quality.
-- [HEAT-FORTE Cattle Powder](https://www.as-traders.in/#products): Veterinary reproductive feed supplement for estrus induction and breeding conditioning.
-- [R.S. DIGESTIVE MIXTURE](https://www.as-traders.in/#products): Ayurvedic herbal stomach powder for indigestion, gas, and bloat relief in livestock.
-- [R.S. CAL-12+ Liquid](https://www.as-traders.in/#products): Bioavailable liquid calcium (35,000 mg/L) and Vitamin D3 tonic for lactation support and milk fever prevention.
-- [FERRICAL-L Liquid](https://www.as-traders.in/#products): Liquid iron, calcium, and lysine tonic for red blood cell formation and calf vitality.
-- [R.S. BUFF Supplement](https://www.as-traders.in/#products): Advanced rumen buffer with sodium bicarbonate, magnesium oxide, and liver extracts to prevent acidosis.
+- [R.S. RAKSHAK](https://www.as-traders.in/#r-s-rakshak): Cattle feed additive combining yeast MOS, sodium bicarbonate, and bentonite for rumen buffering, toxin binding, and milk yield support.
+- [R.S. MIN FORTE CHELATED](https://www.as-traders.in/#r-s-min-forte-chelated): Amino acid chelated mineral and vitamin supplement powder for high-yielding dairy cattle.
+- [CALCIUM PHOS AD3 PLUS](https://www.as-traders.in/#calcium-phos-ad3-plus): High-potency calcium (26%), phosphorus (16%), and Vitamin A/D3 supplement for cattle and poultry.
+- [CAL-PHOS D.C.P.+](https://www.as-traders.in/#cal-phos-d-c-p): Feed-grade dicalcium phosphate supplement with zinc and iron for bone mineralization and eggshell quality.
+- [HEAT-FORTE Cattle Powder](https://www.as-traders.in/#heat-forte): Veterinary reproductive feed supplement for estrus induction and breeding conditioning.
+- [R.S. DIGESTIVE MIXTURE](https://www.as-traders.in/#r-s-digestive-mixture): Ayurvedic herbal stomach powder for indigestion, gas, and bloat relief in livestock.
+- [R.S. CAL-12+ Liquid](https://www.as-traders.in/#r-s-cal-12): Bioavailable liquid calcium (35,000 mg/L) and Vitamin D3 tonic for lactation support and milk fever prevention.
+- [FERRICAL-L Liquid](https://www.as-traders.in/#ferrical-l): Liquid iron, calcium, and lysine tonic for red blood cell formation and calf vitality.
+- [R.S. BUFF Supplement](https://www.as-traders.in/#r-s-buff): Advanced rumen buffer with sodium bicarbonate, magnesium oxide, and liver extracts to prevent acidosis.
+- [YEAST CAL PLUS](https://www.as-traders.in/#yeast-cal-plus): Advanced animal feed supplement that supports rumen health, feed digestion, healthy appetite, and milk production.
+- [TOXIN BINDER PLUS](https://www.as-traders.in/#toxin-binder-plus): Mycotoxin binder powder for cows and buffaloes that binds mycotoxins in contaminated feed and supports gut health and steady feed intake.
+- [BYPASS FAT](https://www.as-traders.in/#bypass-fat): Feed-grade bypass fat for high-energy supplementation that supports milk production, body condition, and reproductive performance.
+- [VITAMIN H LIQUID](https://www.as-traders.in/#vitamin-h-liquid): Liquid biotin feed supplement for cattle that supports hoof strength, skin and coat condition, and healthy milk production.
+- [CALF GROWTH BOOSTER](https://www.as-traders.in/#calf-growth-booster): Feed supplement for calves and young stock that supports healthy growth, appetite, and body weight gain.
+- [LIVER TONIC](https://www.as-traders.in/#liver-tonic): Liver support feed supplement for cattle that supports liver function, digestion, appetite, and feed utilisation.
+
+## Business Services
+- Wholesale supply: Wholesale rates on all formulations, delivered pan-India.
+- Distributorship: A.S. Traders appoints distributors and dealers for its product range, with wholesale pricing and direct logistics support.
+- Third-party manufacturing: Cattle feed supplements manufactured under a customer's own brand, with custom formulations and packaging.
 
 ## Company & Inquiry Links
 - [Official Website](https://www.as-traders.in/): Homepage and product portfolio for A.S. Traders in Moga, Punjab.
 - [Product Formulations](https://www.as-traders.in/#products): View detailed technical parameters, dosage rates, and compositions.
 - [Veterinary FAQ](https://www.as-traders.in/#faq): Frequently asked questions on livestock nutrition and feeding guidelines.
-- [Contact & Inquiry](https://www.as-traders.in/#contact): Direct phone and WhatsApp inquiry links for wholesale and institutional supply.
+- [Contact & Inquiry](https://www.as-traders.in/#contact): Direct phone and WhatsApp inquiry links for wholesale, distributorship, third-party manufacturing, and institutional supply.
