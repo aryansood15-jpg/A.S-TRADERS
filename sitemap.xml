@@ -1,11 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="https://www.xml-sitemaps.com/css/sitemap.css"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
        <loc>https://www.as-traders.in/</loc>
-       <lastmod>2026-08-30T16:43:21+00:00</lastmod>
-       <changefreq>daily</changefreq>
+       <lastmod>2026-12-20T14:30:00+00:00</lastmod>
+       <changefreq>weekly</changefreq>
        <priority>1.0000</priority>
+       <image:image>
+            <image:loc>https://www.as-traders.in/RS_MIN_Forte_900x600.jpg</image:loc>
+            <image:title>R.S. Min Forte Chelated Minerals for cattle</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/Cal_Phos_DCP_900x600.jpg</image:loc>
+            <image:title>Cal-Phos D.C.P.+ feed supplement for poultry and cattle</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/RS_CAL_12_Plus_900x600.jpg</image:loc>
+            <image:title>R.S. Cal-12+ liquid calcium, zinc and vitamin D3</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/Yeast_Cal_Plus_900x600.jpg</image:loc>
+            <image:title>Yeast Cal Plus animal feed supplement</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/Toxin_Binder_Plus_900x600.jpg</image:loc>
+            <image:title>Toxin Binder Plus mycotoxin binder for cows and buffaloes</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/Ferrical_L_900x600.jpg</image:loc>
+            <image:title>Ferrical-L iron, calcium and lysine liquid</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/Fat_Bypass_900x600.jpg</image:loc>
+            <image:title>Bypass Fat feed-grade bypass fat for dairy cattle</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/RS_Rakshak_900x600.jpg</image:loc>
+            <image:title>R.S. Rakshak rumen buffer and toxin binder</image:title>
+       </image:image>
+       <image:image>
+            <image:loc>https://www.as-traders.in/RS_BUFF_900x600.jpg</image:loc>
+            <image:title>R.S. Buff rumen buffer for cattle and buffalo</image:title>
+       </image:image>
   </url>
 </urlset>
